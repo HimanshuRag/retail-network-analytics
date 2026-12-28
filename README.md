@@ -32,7 +32,7 @@ A retail agent network (shops, pharmacies, kiosks that act as service points) ha
 | `agents` | 489 | Agent type, onboarding month, churn month, status |
 | `agent_monthly` | 23,753 | **Fact table** — transactions, value (USD), stock-out days per agent per month, 2020–2024 |
 
-Schema: [`sql/01_schema.sql`](sql/01_schema.sql) · Queries: [`sql/02_kpi_queries.sql`](sql/02_kpi_queries.sql)
+Schema: [sql/01_schema.sql](https://github.com/mhbari/retail-network-analytics/blob/main/sql/01_schema.sql) · Queries: [sql/02_kpi_queries.sql](https://github.com/mhbari/retail-network-analytics/blob/main/sql/02_kpi_queries.sql)
 
 ## 3. Tools
 
