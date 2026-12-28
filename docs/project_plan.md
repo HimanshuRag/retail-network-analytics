@@ -8,7 +8,7 @@ repository would be run as a real project. Names and figures are illustrative.*
 | Item | Detail |
 |---|---|
 | **Project name** | Retail Network Optimization Program (RNOP) |
-| **Sponsor** | VP, Retail Distribution |
+| **Sponsor** | Not Applicable |
 | **Project manager** | Md Hasanujamman Bari |
 | **Problem statement** | Network growth has slowed from 49% to 5% YoY while servicing costs keep rising. Rural territories are over-covered and frequently out of stock. |
 | **Goal** | Raise transactions per agent by 15% in 12 months without increasing total servicing cost |
