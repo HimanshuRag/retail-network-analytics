@@ -1,0 +1,490 @@
+agent_id,territory_id,agent_type,onboard_month,churn_month,status
+A1001,T01,Pharmacy,2020-01-01,,Active
+A1002,T01,Kiosk,2020-01-01,,Active
+A1003,T01,Pharmacy,2020-01-01,,Active
+A1004,T01,Kiosk,2020-01-01,,Active
+A1005,T01,Pharmacy,2020-01-01,,Active
+A1006,T01,Grocery,2020-01-01,,Active
+A1007,T01,Kiosk,2020-01-01,,Active
+A1008,T01,Retailer,2020-01-01,,Active
+A1009,T01,Kiosk,2020-01-01,,Active
+A1010,T01,Mobile Shop,2020-01-01,2022-01-01,Inactive
+A1011,T01,Mobile Shop,2020-01-01,,Active
+A1012,T01,Mobile Shop,2020-01-01,,Active
+A1013,T01,Pharmacy,2020-01-01,,Active
+A1014,T01,Mobile Shop,2020-01-01,,Active
+A1015,T01,Pharmacy,2020-01-01,,Active
+A1016,T01,Retailer,2020-01-01,,Active
+A1017,T01,Mobile Shop,2020-01-01,,Active
+A1018,T01,Kiosk,2020-01-01,2023-07-01,Inactive
+A1019,T01,Kiosk,2020-01-01,,Active
+A1020,T01,Pharmacy,2020-01-01,,Active
+A1021,T01,Grocery,2020-01-01,,Active
+A1022,T01,Kiosk,2020-01-01,,Active
+A1023,T01,Grocery,2020-01-01,,Active
+A1024,T01,Kiosk,2020-01-01,,Active
+A1025,T01,Grocery,2020-01-01,,Active
+A1026,T01,Grocery,2020-01-01,,Active
+A1027,T01,Retailer,2020-01-01,,Active
+A1028,T01,Mobile Shop,2020-01-01,2020-12-01,Inactive
+A1029,T01,Mobile Shop,2020-01-01,,Active
+A1030,T01,Kiosk,2020-01-01,,Active
+A1031,T01,Mobile Shop,2020-01-01,,Active
+A1032,T01,Kiosk,2020-01-01,,Active
+A1033,T01,Pharmacy,2020-01-01,,Active
+A1034,T01,Pharmacy,2020-01-01,,Active
+A1035,T01,Retailer,2020-01-01,,Active
+A1036,T01,Pharmacy,2020-01-01,,Active
+A1037,T01,Retailer,2020-01-01,,Active
+A1038,T01,Pharmacy,2020-01-01,,Active
+A1039,T01,Retailer,2020-01-01,,Active
+A1040,T01,Pharmacy,2020-01-01,,Active
+A1041,T01,Mobile Shop,2020-01-01,,Active
+A1042,T01,Kiosk,2020-01-01,,Active
+A1043,T01,Pharmacy,2020-01-01,,Active
+A1044,T01,Grocery,2020-01-01,,Active
+A1045,T01,Mobile Shop,2020-01-01,,Active
+A1046,T01,Pharmacy,2020-01-01,,Active
+A1047,T01,Pharmacy,2020-01-01,,Active
+A1048,T01,Grocery,2020-01-01,,Active
+A1049,T01,Retailer,2020-01-01,,Active
+A1050,T01,Mobile Shop,2020-01-01,,Active
+A1051,T01,Pharmacy,2020-01-01,,Active
+A1052,T01,Grocery,2020-01-01,,Active
+A1053,T01,Retailer,2020-01-01,,Active
+A1054,T01,Pharmacy,2020-01-01,,Active
+A1055,T01,Pharmacy,2020-01-01,,Active
+A1056,T01,Mobile Shop,2020-01-01,,Active
+A1057,T01,Retailer,2020-01-01,,Active
+A1058,T01,Grocery,2020-01-01,,Active
+A1059,T01,Mobile Shop,2020-01-01,,Active
+A1060,T01,Kiosk,2020-01-01,,Active
+A1061,T01,Retailer,2020-01-01,,Active
+A1062,T01,Kiosk,2020-01-01,,Active
+A1063,T01,Pharmacy,2020-01-01,,Active
+A1064,T01,Mobile Shop,2020-01-01,,Active
+A1065,T01,Grocery,2020-01-01,,Active
+A1066,T01,Grocery,2020-01-01,,Active
+A1067,T01,Kiosk,2020-01-01,,Active
+A1068,T01,Grocery,2020-01-01,,Active
+A1069,T01,Pharmacy,2020-01-01,,Active
+A1070,T01,Kiosk,2020-01-01,,Active
+A1071,T01,Retailer,2020-01-01,,Active
+A1072,T01,Mobile Shop,2020-01-01,,Active
+A1073,T01,Grocery,2020-01-01,,Active
+A1074,T01,Kiosk,2020-01-01,,Active
+A1075,T01,Pharmacy,2020-01-01,,Active
+A1076,T01,Grocery,2020-01-01,,Active
+A1077,T01,Mobile Shop,2020-01-01,,Active
+A1078,T01,Grocery,2020-01-01,,Active
+A1079,T01,Retailer,2020-01-01,,Active
+A1080,T01,Pharmacy,2020-01-01,,Active
+A1081,T01,Retailer,2020-01-01,,Active
+A1082,T01,Kiosk,2020-01-01,,Active
+A1083,T01,Grocery,2020-01-01,,Active
+A1084,T01,Mobile Shop,2020-01-01,2022-05-01,Inactive
+A1085,T01,Pharmacy,2020-01-01,2022-11-01,Inactive
+A1086,T01,Grocery,2020-01-01,,Active
+A1087,T01,Kiosk,2020-01-01,,Active
+A1088,T01,Mobile Shop,2020-01-01,,Active
+A1089,T01,Mobile Shop,2020-01-01,,Active
+A1090,T01,Mobile Shop,2020-01-01,,Active
+A1091,T01,Mobile Shop,2020-01-01,,Active
+A1092,T01,Grocery,2020-01-01,,Active
+A1093,T01,Pharmacy,2020-01-01,,Active
+A1094,T01,Mobile Shop,2020-01-01,,Active
+A1095,T01,Pharmacy,2020-01-01,,Active
+A1096,T01,Retailer,2021-10-01,,Active
+A1097,T01,Kiosk,2021-05-01,,Active
+A1098,T01,Grocery,2021-07-01,2022-04-01,Inactive
+A1099,T01,Pharmacy,2022-05-01,,Active
+A1100,T01,Mobile Shop,2022-02-01,,Active
+A1101,T01,Mobile Shop,2022-03-01,,Active
+A1102,T01,Pharmacy,2021-04-01,,Active
+A1103,T01,Mobile Shop,2022-01-01,,Active
+A1104,T01,Mobile Shop,2022-11-01,,Active
+A1105,T01,Kiosk,2023-06-01,,Active
+A1106,T01,Grocery,2022-03-01,,Active
+A1107,T01,Retailer,2021-06-01,,Active
+A1108,T01,Retailer,2023-08-01,,Active
+A1109,T01,Pharmacy,2023-08-01,,Active
+A1110,T01,Kiosk,2020-12-01,,Active
+A1111,T01,Retailer,2021-06-01,,Active
+A1112,T01,Pharmacy,2021-05-01,,Active
+A1113,T01,Kiosk,2023-04-01,,Active
+A1114,T01,Kiosk,2020-08-01,,Active
+A1115,T01,Grocery,2023-03-01,,Active
+A1116,T01,Grocery,2020-10-01,,Active
+A1117,T01,Mobile Shop,2023-05-01,,Active
+A1118,T01,Retailer,2024-05-01,,Active
+A1119,T01,Pharmacy,2020-12-01,,Active
+A1120,T01,Grocery,2021-11-01,,Active
+A1121,T01,Retailer,2020-08-01,,Active
+A1122,T01,Grocery,2023-12-01,,Active
+A1123,T01,Kiosk,2021-11-01,,Active
+A1124,T01,Retailer,2023-09-01,,Active
+A1125,T01,Retailer,2023-06-01,2024-02-01,Inactive
+A1126,T01,Mobile Shop,2021-08-01,,Active
+A1127,T01,Kiosk,2021-05-01,,Active
+A1128,T01,Mobile Shop,2023-05-01,,Active
+A1129,T01,Kiosk,2020-11-01,,Active
+A1130,T01,Retailer,2021-11-01,,Active
+A1131,T01,Grocery,2022-12-01,,Active
+A1132,T01,Retailer,2020-08-01,,Active
+A1133,T01,Mobile Shop,2023-01-01,,Active
+A1134,T01,Grocery,2022-08-01,,Active
+A1135,T01,Kiosk,2022-05-01,2023-10-01,Inactive
+A1136,T01,Grocery,2023-09-01,,Active
+A1137,T01,Retailer,2022-08-01,,Active
+A1138,T02,Grocery,2020-01-01,,Active
+A1139,T02,Retailer,2020-01-01,,Active
+A1140,T02,Retailer,2020-01-01,,Active
+A1141,T02,Pharmacy,2020-01-01,,Active
+A1142,T02,Pharmacy,2020-01-01,2021-04-01,Inactive
+A1143,T02,Grocery,2020-01-01,,Active
+A1144,T02,Retailer,2020-01-01,2024-03-01,Inactive
+A1145,T02,Grocery,2020-01-01,,Active
+A1146,T02,Retailer,2020-01-01,,Active
+A1147,T02,Pharmacy,2020-01-01,,Active
+A1148,T02,Grocery,2020-01-01,,Active
+A1149,T02,Grocery,2020-01-01,,Active
+A1150,T02,Retailer,2020-01-01,,Active
+A1151,T02,Mobile Shop,2020-01-01,,Active
+A1152,T02,Mobile Shop,2020-01-01,,Active
+A1153,T02,Kiosk,2020-01-01,,Active
+A1154,T02,Mobile Shop,2020-01-01,,Active
+A1155,T02,Kiosk,2020-01-01,,Active
+A1156,T02,Retailer,2020-01-01,,Active
+A1157,T02,Grocery,2020-01-01,2023-09-01,Inactive
+A1158,T02,Kiosk,2020-01-01,,Active
+A1159,T02,Retailer,2020-01-01,,Active
+A1160,T02,Kiosk,2020-01-01,,Active
+A1161,T02,Mobile Shop,2020-01-01,,Active
+A1162,T02,Grocery,2020-01-01,2024-07-01,Inactive
+A1163,T02,Pharmacy,2020-01-01,,Active
+A1164,T02,Pharmacy,2020-01-01,,Active
+A1165,T02,Grocery,2020-01-01,,Active
+A1166,T02,Grocery,2020-01-01,,Active
+A1167,T02,Grocery,2020-01-01,,Active
+A1168,T02,Kiosk,2020-01-01,,Active
+A1169,T02,Mobile Shop,2020-01-01,,Active
+A1170,T02,Mobile Shop,2020-01-01,,Active
+A1171,T02,Mobile Shop,2020-01-01,,Active
+A1172,T02,Retailer,2020-01-01,,Active
+A1173,T02,Grocery,2020-01-01,,Active
+A1174,T02,Grocery,2020-01-01,,Active
+A1175,T02,Retailer,2020-01-01,,Active
+A1176,T02,Grocery,2020-01-01,,Active
+A1177,T02,Kiosk,2020-01-01,,Active
+A1178,T02,Mobile Shop,2020-01-01,,Active
+A1179,T02,Mobile Shop,2020-01-01,,Active
+A1180,T02,Kiosk,2020-01-01,,Active
+A1181,T02,Mobile Shop,2020-01-01,,Active
+A1182,T02,Retailer,2020-01-01,,Active
+A1183,T02,Pharmacy,2020-01-01,,Active
+A1184,T02,Mobile Shop,2020-01-01,,Active
+A1185,T02,Grocery,2020-01-01,,Active
+A1186,T02,Retailer,2020-01-01,2023-05-01,Inactive
+A1187,T02,Grocery,2020-01-01,,Active
+A1188,T02,Mobile Shop,2020-01-01,,Active
+A1189,T02,Kiosk,2020-01-01,2024-05-01,Inactive
+A1190,T02,Grocery,2020-01-01,,Active
+A1191,T02,Pharmacy,2020-01-01,,Active
+A1192,T02,Kiosk,2020-01-01,,Active
+A1193,T02,Kiosk,2020-01-01,,Active
+A1194,T02,Retailer,2020-01-01,,Active
+A1195,T02,Retailer,2020-01-01,2021-02-01,Inactive
+A1196,T02,Grocery,2020-01-01,,Active
+A1197,T02,Kiosk,2020-01-01,,Active
+A1198,T02,Pharmacy,2020-01-01,,Active
+A1199,T02,Mobile Shop,2020-01-01,,Active
+A1200,T02,Kiosk,2020-01-01,,Active
+A1201,T02,Mobile Shop,2020-01-01,,Active
+A1202,T02,Pharmacy,2020-01-01,,Active
+A1203,T02,Mobile Shop,2020-01-01,,Active
+A1204,T02,Grocery,2020-01-01,,Active
+A1205,T02,Kiosk,2020-01-01,,Active
+A1206,T02,Mobile Shop,2020-01-01,,Active
+A1207,T02,Mobile Shop,2020-01-01,,Active
+A1208,T02,Retailer,2020-01-01,,Active
+A1209,T02,Retailer,2020-01-01,,Active
+A1210,T02,Mobile Shop,2020-01-01,,Active
+A1211,T02,Grocery,2020-01-01,,Active
+A1212,T02,Kiosk,2020-01-01,,Active
+A1213,T02,Kiosk,2020-01-01,,Active
+A1214,T02,Retailer,2020-01-01,2024-06-01,Inactive
+A1215,T02,Kiosk,2020-01-01,,Active
+A1216,T02,Pharmacy,2020-01-01,2023-11-01,Inactive
+A1217,T02,Pharmacy,2020-01-01,,Active
+A1218,T02,Retailer,2020-01-01,,Active
+A1219,T02,Pharmacy,2020-01-01,,Active
+A1220,T02,Grocery,2020-01-01,,Active
+A1221,T02,Mobile Shop,2020-01-01,,Active
+A1222,T02,Retailer,2022-10-01,,Active
+A1223,T02,Grocery,2022-09-01,,Active
+A1224,T02,Grocery,2023-12-01,,Active
+A1225,T02,Mobile Shop,2023-11-01,,Active
+A1226,T02,Kiosk,2020-10-01,,Active
+A1227,T02,Retailer,2023-02-01,,Active
+A1228,T02,Grocery,2022-03-01,,Active
+A1229,T02,Kiosk,2022-06-01,,Active
+A1230,T02,Mobile Shop,2022-06-01,,Active
+A1231,T02,Retailer,2021-04-01,,Active
+A1232,T02,Kiosk,2022-02-01,,Active
+A1233,T02,Mobile Shop,2020-09-01,,Active
+A1234,T02,Mobile Shop,2022-01-01,,Active
+A1235,T02,Retailer,2022-10-01,,Active
+A1236,T02,Retailer,2023-10-01,,Active
+A1237,T02,Retailer,2020-08-01,,Active
+A1238,T02,Kiosk,2023-07-01,,Active
+A1239,T02,Mobile Shop,2021-11-01,,Active
+A1240,T02,Grocery,2021-09-01,,Active
+A1241,T02,Kiosk,2023-09-01,,Active
+A1242,T02,Kiosk,2023-07-01,,Active
+A1243,T02,Kiosk,2022-07-01,,Active
+A1244,T02,Mobile Shop,2021-10-01,,Active
+A1245,T02,Mobile Shop,2024-04-01,,Active
+A1246,T02,Kiosk,2021-01-01,,Active
+A1247,T02,Grocery,2022-07-01,,Active
+A1248,T02,Mobile Shop,2021-10-01,,Active
+A1249,T02,Pharmacy,2021-11-01,,Active
+A1250,T02,Retailer,2022-06-01,,Active
+A1251,T02,Pharmacy,2022-05-01,,Active
+A1252,T02,Kiosk,2024-03-01,,Active
+A1253,T02,Pharmacy,2022-10-01,,Active
+A1254,T02,Mobile Shop,2022-05-01,,Active
+A1255,T02,Kiosk,2022-04-01,,Active
+A1256,T02,Mobile Shop,2023-02-01,,Active
+A1257,T02,Kiosk,2021-12-01,,Active
+A1258,T02,Mobile Shop,2023-03-01,,Active
+A1259,T03,Pharmacy,2020-01-01,,Active
+A1260,T03,Kiosk,2020-01-01,2023-02-01,Inactive
+A1261,T03,Kiosk,2020-01-01,,Active
+A1262,T03,Pharmacy,2020-01-01,,Active
+A1263,T03,Pharmacy,2020-01-01,,Active
+A1264,T03,Retailer,2020-01-01,,Active
+A1265,T03,Retailer,2020-01-01,,Active
+A1266,T03,Pharmacy,2020-01-01,,Active
+A1267,T03,Kiosk,2020-01-01,,Active
+A1268,T03,Grocery,2020-01-01,,Active
+A1269,T03,Pharmacy,2020-01-01,,Active
+A1270,T03,Pharmacy,2020-01-01,2021-05-01,Inactive
+A1271,T03,Kiosk,2020-01-01,,Active
+A1272,T03,Pharmacy,2020-01-01,,Active
+A1273,T03,Kiosk,2020-01-01,,Active
+A1274,T03,Pharmacy,2020-01-01,,Active
+A1275,T03,Retailer,2020-01-01,,Active
+A1276,T03,Mobile Shop,2020-01-01,,Active
+A1277,T03,Retailer,2020-01-01,,Active
+A1278,T03,Grocery,2020-01-01,,Active
+A1279,T03,Pharmacy,2020-01-01,,Active
+A1280,T03,Retailer,2020-01-01,,Active
+A1281,T03,Kiosk,2020-01-01,,Active
+A1282,T03,Retailer,2020-01-01,,Active
+A1283,T03,Mobile Shop,2020-01-01,,Active
+A1284,T03,Grocery,2020-01-01,2024-01-01,Inactive
+A1285,T03,Kiosk,2020-01-01,,Active
+A1286,T03,Grocery,2020-01-01,,Active
+A1287,T03,Pharmacy,2020-01-01,,Active
+A1288,T03,Pharmacy,2020-01-01,,Active
+A1289,T03,Pharmacy,2020-01-01,,Active
+A1290,T03,Pharmacy,2020-01-01,,Active
+A1291,T03,Mobile Shop,2020-01-01,,Active
+A1292,T03,Retailer,2020-01-01,,Active
+A1293,T03,Mobile Shop,2020-01-01,,Active
+A1294,T03,Mobile Shop,2020-01-01,,Active
+A1295,T03,Pharmacy,2020-01-01,,Active
+A1296,T03,Kiosk,2020-01-01,,Active
+A1297,T03,Mobile Shop,2020-01-01,,Active
+A1298,T03,Pharmacy,2020-01-01,,Active
+A1299,T03,Mobile Shop,2020-01-01,,Active
+A1300,T03,Kiosk,2023-05-01,,Active
+A1301,T03,Grocery,2023-02-01,,Active
+A1302,T03,Retailer,2022-05-01,,Active
+A1303,T03,Mobile Shop,2022-05-01,,Active
+A1304,T03,Mobile Shop,2023-04-01,,Active
+A1305,T03,Pharmacy,2021-12-01,,Active
+A1306,T03,Retailer,2024-01-01,,Active
+A1307,T03,Pharmacy,2023-07-01,,Active
+A1308,T03,Pharmacy,2024-01-01,,Active
+A1309,T03,Mobile Shop,2024-03-01,,Active
+A1310,T03,Retailer,2021-06-01,,Active
+A1311,T03,Grocery,2021-10-01,,Active
+A1312,T03,Mobile Shop,2022-01-01,,Active
+A1313,T03,Mobile Shop,2023-04-01,,Active
+A1314,T03,Retailer,2022-06-01,,Active
+A1315,T03,Grocery,2024-03-01,,Active
+A1316,T03,Retailer,2020-12-01,,Active
+A1317,T03,Mobile Shop,2020-11-01,,Active
+A1318,T04,Grocery,2020-01-01,,Active
+A1319,T04,Retailer,2020-01-01,,Active
+A1320,T04,Pharmacy,2020-01-01,,Active
+A1321,T04,Pharmacy,2020-01-01,,Active
+A1322,T04,Kiosk,2020-01-01,,Active
+A1323,T04,Mobile Shop,2020-01-01,,Active
+A1324,T04,Mobile Shop,2020-01-01,,Active
+A1325,T04,Kiosk,2020-01-01,,Active
+A1326,T04,Mobile Shop,2020-01-01,,Active
+A1327,T04,Retailer,2020-01-01,,Active
+A1328,T04,Grocery,2020-01-01,,Active
+A1329,T04,Retailer,2020-01-01,,Active
+A1330,T04,Pharmacy,2020-01-01,,Active
+A1331,T04,Kiosk,2020-01-01,,Active
+A1332,T04,Kiosk,2020-01-01,,Active
+A1333,T04,Grocery,2020-01-01,,Active
+A1334,T04,Grocery,2020-01-01,,Active
+A1335,T04,Kiosk,2020-01-01,,Active
+A1336,T04,Mobile Shop,2020-01-01,,Active
+A1337,T04,Pharmacy,2020-01-01,,Active
+A1338,T04,Grocery,2020-01-01,,Active
+A1339,T04,Grocery,2020-01-01,,Active
+A1340,T04,Mobile Shop,2020-01-01,2022-07-01,Inactive
+A1341,T04,Kiosk,2020-01-01,2022-08-01,Inactive
+A1342,T04,Retailer,2020-01-01,,Active
+A1343,T04,Mobile Shop,2020-01-01,,Active
+A1344,T04,Pharmacy,2020-01-01,,Active
+A1345,T04,Mobile Shop,2020-01-01,,Active
+A1346,T04,Pharmacy,2020-01-01,,Active
+A1347,T04,Mobile Shop,2020-01-01,,Active
+A1348,T04,Kiosk,2020-01-01,,Active
+A1349,T04,Retailer,2020-01-01,,Active
+A1350,T04,Mobile Shop,2020-01-01,,Active
+A1351,T04,Grocery,2020-01-01,2024-05-01,Inactive
+A1352,T04,Retailer,2020-01-01,,Active
+A1353,T04,Mobile Shop,2021-12-01,,Active
+A1354,T04,Pharmacy,2022-07-01,,Active
+A1355,T04,Grocery,2021-05-01,,Active
+A1356,T04,Kiosk,2023-01-01,,Active
+A1357,T04,Mobile Shop,2023-08-01,,Active
+A1358,T04,Grocery,2022-09-01,,Active
+A1359,T04,Kiosk,2023-09-01,,Active
+A1360,T04,Retailer,2023-04-01,,Active
+A1361,T04,Mobile Shop,2023-09-01,,Active
+A1362,T04,Mobile Shop,2021-11-01,,Active
+A1363,T04,Mobile Shop,2023-03-01,,Active
+A1364,T04,Pharmacy,2022-02-01,,Active
+A1365,T04,Kiosk,2022-01-01,2023-04-01,Inactive
+A1366,T04,Kiosk,2020-11-01,,Active
+A1367,T04,Retailer,2024-05-01,,Active
+A1368,T04,Pharmacy,2024-02-01,,Active
+A1369,T04,Mobile Shop,2021-02-01,,Active
+A1370,T04,Retailer,2023-01-01,,Active
+A1371,T04,Grocery,2023-01-01,,Active
+A1372,T04,Retailer,2024-04-01,,Active
+A1373,T04,Kiosk,2020-08-01,,Active
+A1374,T04,Retailer,2021-06-01,,Active
+A1375,T04,Retailer,2023-09-01,,Active
+A1376,T04,Grocery,2023-08-01,,Active
+A1377,T04,Grocery,2024-01-01,,Active
+A1378,T04,Pharmacy,2023-11-01,,Active
+A1379,T04,Mobile Shop,2023-04-01,,Active
+A1380,T04,Mobile Shop,2023-05-01,,Active
+A1381,T04,Grocery,2022-01-01,,Active
+A1382,T04,Pharmacy,2020-12-01,2023-12-01,Inactive
+A1383,T04,Pharmacy,2023-05-01,,Active
+A1384,T05,Retailer,2020-01-01,,Active
+A1385,T05,Pharmacy,2020-01-01,,Active
+A1386,T05,Grocery,2020-01-01,,Active
+A1387,T05,Grocery,2020-01-01,,Active
+A1388,T05,Retailer,2020-01-01,,Active
+A1389,T05,Kiosk,2020-01-01,,Active
+A1390,T05,Retailer,2020-01-01,,Active
+A1391,T05,Pharmacy,2020-01-01,,Active
+A1392,T05,Retailer,2020-01-01,,Active
+A1393,T05,Kiosk,2020-01-01,,Active
+A1394,T05,Mobile Shop,2020-01-01,,Active
+A1395,T05,Pharmacy,2020-01-01,,Active
+A1396,T05,Kiosk,2020-01-01,,Active
+A1397,T05,Grocery,2020-01-01,,Active
+A1398,T05,Mobile Shop,2020-01-01,,Active
+A1399,T05,Mobile Shop,2020-01-01,,Active
+A1400,T05,Mobile Shop,2020-01-01,,Active
+A1401,T05,Retailer,2020-01-01,,Active
+A1402,T05,Grocery,2020-01-01,,Active
+A1403,T05,Retailer,2020-01-01,,Active
+A1404,T05,Kiosk,2020-01-01,2022-05-01,Inactive
+A1405,T05,Grocery,2020-01-01,,Active
+A1406,T05,Retailer,2020-01-01,,Active
+A1407,T05,Grocery,2020-01-01,,Active
+A1408,T05,Mobile Shop,2020-01-01,,Active
+A1409,T05,Pharmacy,2020-01-01,,Active
+A1410,T05,Pharmacy,2020-01-01,,Active
+A1411,T05,Mobile Shop,2020-10-01,,Active
+A1412,T05,Grocery,2024-03-01,,Active
+A1413,T05,Retailer,2021-02-01,,Active
+A1414,T05,Grocery,2024-01-01,,Active
+A1415,T05,Mobile Shop,2023-08-01,,Active
+A1416,T05,Kiosk,2022-06-01,,Active
+A1417,T05,Mobile Shop,2024-05-01,,Active
+A1418,T05,Grocery,2021-07-01,,Active
+A1419,T05,Pharmacy,2021-05-01,,Active
+A1420,T05,Pharmacy,2020-07-01,,Active
+A1421,T05,Retailer,2021-03-01,,Active
+A1422,T05,Kiosk,2023-03-01,,Active
+A1423,T05,Mobile Shop,2024-04-01,,Active
+A1424,T05,Retailer,2021-10-01,2023-06-01,Inactive
+A1425,T05,Kiosk,2021-06-01,,Active
+A1426,T05,Retailer,2023-04-01,,Active
+A1427,T05,Grocery,2020-11-01,,Active
+A1428,T05,Mobile Shop,2022-04-01,,Active
+A1429,T05,Pharmacy,2021-03-01,,Active
+A1430,T05,Pharmacy,2024-01-01,,Active
+A1431,T05,Mobile Shop,2024-05-01,,Active
+A1432,T05,Kiosk,2020-11-01,,Active
+A1433,T05,Kiosk,2021-09-01,,Active
+A1434,T05,Kiosk,2021-11-01,,Active
+A1435,T06,Kiosk,2020-01-01,,Active
+A1436,T06,Pharmacy,2020-01-01,,Active
+A1437,T06,Mobile Shop,2020-01-01,,Active
+A1438,T06,Mobile Shop,2020-01-01,,Active
+A1439,T06,Grocery,2020-01-01,,Active
+A1440,T06,Pharmacy,2020-01-01,,Active
+A1441,T06,Kiosk,2020-01-01,,Active
+A1442,T06,Grocery,2020-01-01,,Active
+A1443,T06,Mobile Shop,2020-01-01,,Active
+A1444,T06,Grocery,2020-01-01,2024-11-01,Inactive
+A1445,T06,Pharmacy,2020-01-01,,Active
+A1446,T06,Retailer,2020-01-01,,Active
+A1447,T06,Mobile Shop,2020-01-01,,Active
+A1448,T06,Pharmacy,2020-01-01,,Active
+A1449,T06,Retailer,2020-01-01,,Active
+A1450,T06,Grocery,2020-01-01,,Active
+A1451,T06,Kiosk,2020-01-01,,Active
+A1452,T06,Mobile Shop,2020-01-01,,Active
+A1453,T06,Pharmacy,2020-01-01,,Active
+A1454,T06,Mobile Shop,2020-01-01,,Active
+A1455,T06,Mobile Shop,2020-01-01,,Active
+A1456,T06,Kiosk,2020-01-01,,Active
+A1457,T06,Kiosk,2020-01-01,,Active
+A1458,T06,Mobile Shop,2020-01-01,,Active
+A1459,T06,Mobile Shop,2020-01-01,,Active
+A1460,T06,Kiosk,2020-01-01,2023-10-01,Inactive
+A1461,T06,Pharmacy,2020-01-01,,Active
+A1462,T06,Retailer,2020-01-01,,Active
+A1463,T06,Mobile Shop,2020-01-01,,Active
+A1464,T06,Grocery,2020-01-01,,Active
+A1465,T06,Retailer,2020-01-01,,Active
+A1466,T06,Retailer,2020-01-01,,Active
+A1467,T06,Kiosk,2020-01-01,,Active
+A1468,T06,Grocery,2020-01-01,,Active
+A1469,T06,Mobile Shop,2020-01-01,2022-04-01,Inactive
+A1470,T06,Mobile Shop,2020-01-01,,Active
+A1471,T06,Grocery,2020-01-01,,Active
+A1472,T06,Kiosk,2020-01-01,,Active
+A1473,T06,Retailer,2022-12-01,,Active
+A1474,T06,Grocery,2021-11-01,,Active
+A1475,T06,Retailer,2020-07-01,,Active
+A1476,T06,Mobile Shop,2021-01-01,,Active
+A1477,T06,Retailer,2024-03-01,,Active
+A1478,T06,Kiosk,2021-05-01,,Active
+A1479,T06,Kiosk,2021-01-01,,Active
+A1480,T06,Retailer,2021-03-01,,Active
+A1481,T06,Grocery,2020-10-01,,Active
+A1482,T06,Grocery,2021-02-01,,Active
+A1483,T06,Retailer,2022-03-01,,Active
+A1484,T06,Kiosk,2024-03-01,,Active
+A1485,T06,Kiosk,2022-09-01,,Active
+A1486,T06,Kiosk,2021-08-01,,Active
+A1487,T06,Retailer,2022-04-01,,Active
+A1488,T06,Kiosk,2023-02-01,,Active
+A1489,T06,Pharmacy,2023-11-01,,Active

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retail Network Executive Dashboard</title>
+<style>
+:root{--ink:#1d2330;--muted:#5b6472;--navy:#1F3A5F;--teal:#2A9D8F;--amber:#E9A23B;--bg:#f4f6f9;--card:#fff;--line:#e3e7ec}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:22px 32px}header h1{margin:0;font-size:22px}header p{margin:4px 0 0;opacity:.8;font-size:13px}
+main{padding:24px 32px;max-width:1280px;margin:auto}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi .l{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.kpi .v{font-size:26px;font-weight:700;margin-top:4px}.kpi .s{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.card img{width:100%;display:block}.wide{grid-column:1/-1}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase}
+.tag{padding:2px 8px;border-radius:99px;font-size:11px;color:#fff}.urban{background:var(--navy)}.semi{background:var(--teal)}.rural{background:var(--amber)}
+.note{font-size:12px;color:var(--muted);margin-top:16px}
+@media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Retail Agent Network — Executive Dashboard</h1><p>FY2020–2024 · 6 territories · simulated portfolio dataset</p></header>
+<main>
+<div class="kpis">
+<div class="kpi"><div class="l">Active agents</div><div class="v">459</div><div class="s">up from 320 in Jan 2020</div></div>
+<div class="kpi"><div class="l">2024 transactions</div><div class="v">9.09M</div><div class="s">$219.9M value</div></div>
+<div class="kpi"><div class="l">YoY growth 2024</div><div class="v">5.5%</div><div class="s">down from 48.8% in 2021</div></div>
+<div class="kpi"><div class="l">Top 25% agents</div><div class="v">45.4%</div><div class="s">of total volume</div></div>
+<div class="kpi"><div class="l">Stock-out penalty</div><div class="v">−33%</div><div class="s">txns at 3+ stock-out days</div></div>
+</div>
+<div class="grid">
+<div class="card wide"><img src="../images/01_monthly_trend.png" alt="Monthly trend"></div>
+<div class="card"><img src="../images/03_territory_matrix.png" alt="Territory matrix"></div>
+<div class="card"><img src="../images/04_agent_tiers.png" alt="Agent tiers"></div>
+<div class="card wide"><h3 style="margin:4px 6px 10px">Territory scorecard — 2024</h3><table><tr><th>Territory</th><th>Type</th><th>Agents</th><th>Transactions</th><th>Txn / agent / month</th><th>Agents per 100K pop</th><th>Avg stock-out days</th></tr><tr><td>North Hub</td><td><span class='tag urban'>Urban</span></td><td>130</td><td>3,278,703</td><td>2,102</td><td>61.9</td><td>0.85</td></tr><tr><td>Harbor City</td><td><span class='tag urban'>Urban</span></td><td>116</td><td>2,748,564</td><td>1,975</td><td>62.7</td><td>0.88</td></tr><tr><td>East Valley</td><td><span class='tag semi'>Semi-urban</span></td><td>56</td><td>1,000,454</td><td>1,489</td><td>60.9</td><td>0.85</td></tr><tr><td>Lake District</td><td><span class='tag semi'>Semi-urban</span></td><td>53</td><td>845,729</td><td>1,330</td><td>62.4</td><td>0.85</td></tr><tr><td>River Delta</td><td><span class='tag rural'>Rural</span></td><td>62</td><td>826,313</td><td>1,111</td><td>79.5</td><td>1.82</td></tr><tr><td>Hill Region</td><td><span class='tag rural'>Rural</span></td><td>49</td><td>386,815</td><td>658</td><td>80.3</td><td>1.81</td></tr></table></div>
+<div class="card"><img src="../images/05_stockout_impact.png" alt="Stockout"></div>
+<div class="card"><img src="../images/06_ramp_up.png" alt="Ramp up"></div>
+</div>
+<p class="note">Built by Md Hasanujamman Bari with SQL + Python. All data is simulated for portfolio purposes.</p>
+</main></body></html>

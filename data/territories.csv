@@ -1,0 +1,7 @@
+territory_id,territory_name,area_type,population_k
+T01,North Hub,Urban,2100
+T02,Harbor City,Urban,1850
+T03,East Valley,Semi-urban,920
+T04,River Delta,Rural,780
+T05,Hill Region,Rural,610
+T06,Lake District,Semi-urban,850

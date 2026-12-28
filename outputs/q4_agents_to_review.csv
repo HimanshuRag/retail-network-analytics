@@ -1,0 +1,26 @@
+agent_id,territory_name,agent_type,onboard_month,avg_monthly_txn,avg_stockout_days
+A1405,Hill Region,Grocery,2020-01-01,166.0,1.5
+A1421,Hill Region,Retailer,2021-03-01,214.0,2.4
+A1403,Hill Region,Retailer,2020-01-01,278.0,2.1
+A1384,Hill Region,Retailer,2020-01-01,324.0,1.9
+A1409,Hill Region,Pharmacy,2020-01-01,351.0,1.7
+A1479,Lake District,Kiosk,2021-01-01,385.0,0.8
+A1322,River Delta,Kiosk,2020-01-01,389.0,2.2
+A1434,Hill Region,Kiosk,2021-11-01,390.0,1.8
+A1402,Hill Region,Grocery,2020-01-01,396.0,1.8
+A1413,Hill Region,Retailer,2021-02-01,401.0,1.8
+A1326,River Delta,Mobile Shop,2020-01-01,409.0,2.3
+A1410,Hill Region,Pharmacy,2020-01-01,428.0,1.8
+A1396,Hill Region,Kiosk,2020-01-01,428.0,1.3
+A1091,North Hub,Mobile Shop,2020-01-01,440.0,0.8
+A1393,Hill Region,Kiosk,2020-01-01,443.0,1.9
+A1164,Harbor City,Pharmacy,2020-01-01,464.0,0.8
+A1397,Hill Region,Grocery,2020-01-01,476.0,2.1
+A1427,Hill Region,Grocery,2020-11-01,501.0,2.0
+A1401,Hill Region,Retailer,2020-01-01,509.0,2.4
+A1432,Hill Region,Kiosk,2020-11-01,525.0,2.7
+A1333,River Delta,Grocery,2020-01-01,541.0,2.0
+A1331,River Delta,Kiosk,2020-01-01,549.0,2.3
+A1275,East Valley,Retailer,2020-01-01,557.0,0.8
+A1458,Lake District,Mobile Shop,2020-01-01,562.0,0.9
+A1389,Hill Region,Kiosk,2020-01-01,562.0,1.5

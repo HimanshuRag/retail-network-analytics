@@ -1,0 +1,20 @@
+{
+  "agents_total": 489,
+  "agent_months": 23753,
+  "yoy": {
+    "2021": 48.78,
+    "2022": 17.77,
+    "2023": 11.74,
+    "2024": 5.49
+  },
+  "top_quartile_share": 45.4,
+  "bottom_quartile_share": 9.8,
+  "stockout": {
+    "0 days": 1856.0,
+    "1-2 days": 1590.0,
+    "3+ days": 1236.0
+  },
+  "ramp_m0": 531.0,
+  "ramp_m6": 1538.0,
+  "agents_to_review": 25
+}
