@@ -15,7 +15,7 @@ FROM yearly ORDER BY yr;
 SELECT t.territory_name, t.area_type,
        COUNT(DISTINCT m.agent_id)                                   AS active_agents,
        SUM(m.txn_count)                                             AS txns_2024,
-       ROUND(1.0 * SUM(m.txn_count) / COUNT(DISTINCT m.agent_id)/12, 0) AS txn_per_agent_month,
+       ROUND(1.0 * SUM(m.txn_count) / COUNT(*), 0)                      AS txn_per_agent_month, -- one row per recorded agent-month
        ROUND(1000.0 * COUNT(DISTINCT m.agent_id) / t.population_k, 2)   AS agents_per_100k_pop,
        ROUND(AVG(m.stockout_days), 2)                               AS avg_stockout_days
 FROM agent_monthly m
@@ -28,13 +28,13 @@ GROUP BY t.territory_id ORDER BY txns_2024 DESC;
 -- Q3. Agent performance tiers (quartiles) in 2024
 -- ============================================================
 WITH perf AS (
-    SELECT agent_id, AVG(txn_count) AS avg_txn
+    SELECT agent_id, AVG(txn_count) AS avg_txn, SUM(txn_count) AS total_txn
     FROM agent_monthly WHERE month >= '2024-01-01' GROUP BY agent_id
 ), tiered AS (
-    SELECT agent_id, avg_txn, NTILE(4) OVER (ORDER BY avg_txn DESC) AS quartile FROM perf
+    SELECT agent_id, avg_txn, total_txn, NTILE(4) OVER (ORDER BY avg_txn DESC) AS quartile FROM perf
 )
 SELECT quartile, COUNT(*) AS agents, ROUND(AVG(avg_txn),0) AS avg_monthly_txn,
-       ROUND(100.0 * SUM(avg_txn) / (SELECT SUM(avg_txn) FROM perf), 1) AS share_of_volume_pct
+       ROUND(100.0 * SUM(total_txn) / (SELECT SUM(total_txn) FROM perf), 1) AS share_of_volume_pct
 FROM tiered GROUP BY quartile ORDER BY quartile;
 
 -- ============================================================

@@ -66,7 +66,7 @@ R = Responsible, A = Accountable, C = Consulted, I = Informed
 | KPI | Baseline (2024) | Target |
 |---|---|---|
 | Transactions per agent / month (network) | ~1,650 | +15% |
-| Hill Region txns per agent / month | 658 | 850 |
+| Hill Region txns per agent / month | 673 | 850 |
 | Agent-months with 3+ stock-out days | 12% | < 5% |
 | Months to productivity (new agents) | 6 | 4 |
 | Bottom-quartile share of agents in rural areas | high | reduced by consolidation |

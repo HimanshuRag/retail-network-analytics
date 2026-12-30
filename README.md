@@ -56,11 +56,11 @@ Adding more agents no longer drives growth the way it did in 2021. The next phas
 
 ### Rural territories are over-covered but under-productive
 River Delta and Hill Region have **~80 agents per 100K people** (vs ~62 in urban areas) but
-the **lowest transactions per agent**. Hill Region agents average **658 txns/month vs 2,102 in North Hub**.
+the **lowest transactions per agent**. Hill Region agents average **673 txns/month vs 2,122 in North Hub**.
 
 ![Territory matrix](images/03_territory_matrix.png)
 
-### The top 25% of agents generate 45% of volume
+### The top 25% of agents generate 46% of volume
 The bottom quartile produces under 10%. Query Q4 lists **25 long-tenure, bottom-quartile agents** for
 review — most of them in Hill Region.
 
